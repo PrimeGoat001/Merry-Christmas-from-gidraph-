@@ -3,156 +3,167 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1.0">
-<meta name="theme-color" content="#ffb6c9">
-<title>A Little Surprise for Ruth 💗</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Special Gift for Ruth ❤️</title>
 <style>
-:root{--ink:#55283c}
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;font-family:system-ui,sans-serif;color:var(--ink);background:linear-gradient(135deg,#ffe0eb,#fff1d9 48%,#e8dcff);overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(#fff 1.5px,transparent 2px);background-size:32px 32px;opacity:.6;animation:sparkle 5s ease-in-out infinite alternate}
-@keyframes sparkle{to{opacity:.25;transform:translateY(8px)}}
-.floaties{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
-.floaties span{position:absolute;bottom:-50px;animation:floatUp linear infinite;opacity:.7}
-@keyframes floatUp{to{transform:translateY(-115vh) rotate(360deg);opacity:0}}
-main{position:relative;z-index:1;min-height:100vh;display:grid;place-items:center;padding:26px 15px}
-.card{width:min(620px,100%);padding:clamp(25px,6vw,48px) clamp(18px,5vw,42px);border:2px solid #fff9;border-radius:30px;background:#ffffffdf;backdrop-filter:blur(10px);box-shadow:0 22px 70px #9b547333;text-align:center;position:relative;overflow:hidden}
-.card:before{content:"";position:absolute;inset:9px;border:1px dashed #f3a4bf;border-radius:23px;pointer-events:none}
-.content{position:relative;z-index:1}
-.eyebrow{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#b34a76;font-weight:800}
-h1{font-family:Georgia,serif;font-size:clamp(2.3rem,9vw,4.3rem);line-height:1.05;color:#d9437c;margin:16px 0}
-h2{font-family:Georgia,serif;font-size:clamp(1.8rem,7vw,3rem);color:#d9437c;margin:12px 0}
-p{font-size:clamp(15px,3.8vw,18px);line-height:1.75;color:#684357}
-.emoji{font-size:clamp(2.5rem,10vw,4.5rem);margin:12px 0;display:block;animation:bob 2.5s ease-in-out infinite}
-@keyframes bob{50%{transform:translateY(-8px) rotate(4deg)}}
-.buttons{display:flex;justify-content:center;gap:13px;flex-wrap:wrap;margin:27px auto 12px}
-button{border:0;border-radius:999px;padding:14px 27px;font-weight:800;font-size:16px;cursor:pointer;min-width:118px;box-shadow:0 8px 18px #a34d7026;transition:filter .18s}
-button:active{filter:brightness(.96)}
-.yes{background:linear-gradient(135deg,#ff4f87,#ff8ab0);color:white}
-.no{background:#fff;color:#9a5473;border:1px solid #efb5cb}
-.choice-area{position:relative;width:min(340px,100%);height:112px;margin:24px auto 0}
-.yes-position{position:absolute;left:calc(50% - 130px);top:0;z-index:2}
-.choice-area .no{position:absolute;left:calc(50% + 12px);top:0;z-index:3;touch-action:manipulation}
+body{
+ margin:0;min-height:100vh;font-family:Arial,sans-serif;
+ background:linear-gradient(135deg,#ff9a9e,#fad0c4,#fbc2eb);
+ display:flex;align-items:center;justify-content:center;
+ text-align:center;padding:20px;color:#642b45;
+ overflow-x:hidden
+}
+.card{
+ background:#ffffffdf;padding:30px 22px;border-radius:25px;
+ width:100%;max-width:430px;box-shadow:0 10px 35px #8c315044;
+ position:relative;overflow:hidden
+}
+h1{color:#e84393}
+p{line-height:1.7}
+button{
+ border:0;border-radius:30px;padding:13px 25px;
+ font-size:16px;font-weight:bold;cursor:pointer;margin:8px;
+ background:#ff4f91;color:white
+}
+button.secondary{background:#777}
+button:hover{transform:scale(1.04)}
 .hidden{display:none}
-.note{font-size:12px;color:#a36b84;margin-top:17px}
-.garden{font-size:clamp(25px,7vw,42px);letter-spacing:4px;line-height:1.7;animation:sway 4s ease-in-out infinite alternate}
-@keyframes sway{to{transform:rotate(2deg) scale(1.03)}}
-.success{background:linear-gradient(135deg,#fff4fa,#fff9e9 45%,#f2eaff)}
-.success h1{background:linear-gradient(90deg,#ed4c91,#9d65db,#ef9a45);background-clip:text;-webkit-background-clip:text;color:transparent}
-.footer{font-size:12px;color:#a16b83;margin-top:25px}
-@media(max-width:390px){button{min-width:108px;padding:13px 20px}.yes-position{left:calc(50% - 125px)}}
+.choices{position:relative;height:100px;margin-top:15px}
+#cuddleNo{position:absolute;left:58%;top:10px;background:#777}
+#cuddleYes{position:relative}
+.flowers{font-size:35px;line-height:1.7;animation:pop 1s infinite alternate}
+@keyframes pop{to{transform:scale(1.08)}}
+input{
+ padding:14px;border:2px solid #ff75a9;border-radius:12px;
+ width:85%;font-size:20px;text-align:center;letter-spacing:8px
+}
+.message{
+ background:#fff0f6;padding:18px;border-radius:18px;
+ margin-top:15px;line-height:1.8;overflow-wrap:anywhere
+}
+#secretBtn{background:#6c4ab6}
+.small{font-size:13px;color:#92516c}
 </style>
 </head>
 <body>
-<div class="floaties" id="floaties"></div>
-<main>
 
-<section class="card" id="gate">
-<div class="content">
-<div class="eyebrow">A tiny surprise • from Collins</div>
-<span class="emoji">💌🌷</span>
-<h1>Hey Ruth!</h1>
-<p>This is a special little gift from Collins. There's a sweet surprise waiting for you inside… are you ready? 🥹💗</p>
-<div class="buttons">
-<button class="yes" id="readyYes">Yesss! 💕</button>
-<button class="no" id="readyNo" style="position:static">Not yet 🙈</button>
-</div>
-<div class="note">P.S. Only good vibes beyond this gate. ✨</div>
-</div>
-</section>
+<div class="card">
 
-<section class="card hidden" id="question">
-<div class="content">
-<div class="eyebrow">One little question for you</div>
-<div class="garden">🌸🌷🌼🌹🌺</div>
-<h2>Hey Ruth… 💗</h2>
-<p>Since we've planned a lot for the 24th, I was thinking… what if we make some time to cuddle? 🤗🥹</p>
-<p>Just us, a cosy moment, and plenty of smiles. What do you say? 🫶</p>
-<div class="choice-area" id="choiceArea">
-<div class="yes-position">
-<button class="yes" id="cuddleYes">Yesss 🤗💗</button>
-</div>
-<button class="no" id="cuddleNo" type="button">No 🙃</button>
-</div>
-<div class="note">😂 The No button is feeling shy today. But your answer is always yours to choose. 💛</div>
-</div>
-</section>
+ <section id="welcome">
+  <div class="flowers">🌹💐🌷</div>
+  <h1>Hey Ruth ❤️</h1>
+  <p>This is a special gift from Collins.</p>
+  <h2>Are you ready? 🥹</h2>
+  <button onclick="showQuestion()">Yes, I'm ready ❤️</button>
+  <button class="secondary" onclick="waitMessage()">Not yet 😂</button>
+  <p id="waitText" class="small"></p>
+ </section>
 
-<section class="card hidden success" id="yay">
-<div class="content">
-<div class="eyebrow">Officially made my day</div>
-<div class="garden">🌷🌸🌼🌹🌺🌻</div>
-<span class="emoji">🥳💐💖</span>
-<h1>Congratulations, Ruth!</h1>
-<h2>It's a yes! 😭💕</h2>
-<p>Don't worry ml, I got you 😂😂🤗</p>
-<p>Get ready for cosy vibes, warm cuddles and a lovely time together. I can't wait to see you! 🥹🫶</p>
-<div class="garden">🌸🌹🌼💗🌷</div>
-<h2>Byeeee! 👋💞</h2>
-<p>See you on the 24th! 😘</p>
-<div class="footer">A little surprise made with 💗 by Collins</div>
-</div>
-</section>
+ <section id="question" class="hidden">
+  <div class="flowers">💕🌸💕</div>
+  <h1>One little question, Ruth 😏</h1>
+  <p>So about the 24th... I hope you're ready for some cuddles with Collins. 😂❤️</p>
+  <h3>Are you ready, ml? 🥹</h3>
+  <div class="choices" id="choiceArea">
+   <button id="cuddleYes" onclick="congratulations()">YES ❤️</button>
+   <button id="cuddleNo" type="button">NO 😂</button>
+  </div>
+ </section>
 
-</main>
+ <section id="congrats" class="hidden">
+  <div class="flowers">🌹🌷💐🌸🌺🌻</div>
+  <h1>Congratulations Ruth! 🎉❤️</h1>
+  <p>Don't worry ml, I got you 😂😂</p>
+  <h2>Byeee! See you on 24th 😘</h2>
+  <div class="flowers">💐🌹💕🌷</div>
+  <button id="secretBtn" onclick="showPin()">🔐 SECRET</button>
+  <p class="small">There's something else waiting for you... 😏</p>
+ </section>
+
+ <section id="pinPage" class="hidden">
+  <div class="flowers">🔐❤️</div>
+  <h1>Secret Message</h1>
+  <p>Ask Collins for the 4-digit PIN to unlock your message. 😏</p>
+  <input id="pinInput" type="password" inputmode="numeric"
+   maxlength="4" placeholder="••••">
+  <br>
+  <button onclick="checkPin()">Unlock 💌</button>
+  <p id="pinError" class="small"></p>
+  <button class="secondary" onclick="backToCongrats()">Back</button>
+ </section>
+
+ <section id="secretMessage" class="hidden">
+  <div class="flowers">💌🌹💕</div>
+  <h1>For You, Ruth ❤️</h1>
+  <div class="message">
+   yooo rada mpoa hope uko bie kusema tu ukweli nakuanga nimekudedi mbaya na hiyo 24th jooh naona kaa ni baraka 😂 na mi nadai kukusmash jooh that's it nimeamua Leo kukushow
+  </div>
+  <p>😂😂❤️</p>
+  <button onclick="backToCongrats()">Okayyy 😂💞</button>
+ </section>
+
+</div>
+
 <script>
-const ids=['gate','question','yay'];
-
-function show(id){
-ids.forEach(x=>document.getElementById(x).classList.toggle('hidden',x!==id));
-window.scrollTo({top:0,behavior:'smooth'});
-}
-
-document.getElementById('readyYes').addEventListener('click',()=>show('question'));
-document.getElementById('cuddleYes').addEventListener('click',()=>show('yay'));
-
-// Only YES advances. Tapping NO makes it dodge.
-const noBtn=document.getElementById('cuddleNo');
-const area=document.getElementById('choiceArea');
-let moveCount=0;
-
-function dodge(e){
-if(e){
-e.preventDefault();
-e.stopPropagation();
-}
-
-const maxX=Math.max(0,area.clientWidth-noBtn.offsetWidth);
-const maxY=Math.max(0,area.clientHeight-noBtn.offsetHeight);
-
-const spots=[
-{x:maxX-2,y:0},
-{x:0,y:maxY},
-{x:Math.floor(maxX*.52),y:Math.floor(maxY*.2)},
-{x:Math.floor(maxX*.18),y:Math.floor(maxY*.62)}
+const sections = [
+ "welcome","question","congrats","pinPage","secretMessage"
 ];
 
-const s=spots[moveCount%spots.length];
-moveCount++;
-
-noBtn.style.left=s.x+'px';
-noBtn.style.top=s.y+'px';
+function showPage(id){
+ sections.forEach(section=>{
+  document.getElementById(section).classList.add("hidden");
+ });
+ document.getElementById(id).classList.remove("hidden");
 }
 
-noBtn.addEventListener('pointerdown',dodge);
-noBtn.addEventListener('click',dodge);
-noBtn.addEventListener('pointerenter',e=>{
-if(e.pointerType==='mouse')dodge(e);
+function showQuestion(){showPage("question")}
+function congratulations(){showPage("congrats")}
+function showPin(){
+ document.getElementById("pinInput").value="";
+ document.getElementById("pinError").textContent="";
+ showPage("pinPage");
+}
+function backToCongrats(){showPage("congrats")}
+
+function waitMessage(){
+ document.getElementById("waitText").textContent=
+ "Take your time, Ruth 😂❤️";
+}
+
+function checkPin(){
+ const pin=document.getElementById("pinInput").value;
+ if(pin==="9767"){
+  showPage("secretMessage");
+ }else{
+  document.getElementById("pinError").textContent=
+  "Wrong PIN 😂 Ask Collins for the correct one!";
+ }
+}
+
+const noButton=document.getElementById("cuddleNo");
+const choiceArea=document.getElementById("choiceArea");
+
+function dodge(){
+ const area=choiceArea.getBoundingClientRect();
+ const button=noButton.getBoundingClientRect();
+ const maxX=Math.max(0,area.width-button.width);
+ const maxY=Math.max(0,area.height-button.height);
+ noButton.style.left=Math.random()*maxX+"px";
+ noButton.style.top=Math.random()*maxY+"px";
+}
+
+noButton.addEventListener("pointerdown",function(e){
+ e.preventDefault();
+ dodge();
 });
-
-// Floating flowers and hearts
-const floaties=document.getElementById('floaties');
-const symbols=['🌸','💗','🌷','✨','🌼','💕'];
-
-for(let i=0;i<22;i++){
-const s=document.createElement('span');
-s.textContent=symbols[i%symbols.length];
-s.style.left=Math.random()*100+'%';
-s.style.fontSize=(15+Math.random()*18)+'px';
-s.style.animationDuration=(9+Math.random()*12)+'s';
-s.style.animationDelay=(-Math.random()*18)+'s';
-floaties.appendChild(s);
-}
+noButton.addEventListener("click",function(e){
+ e.preventDefault();
+ dodge();
+});
+noButton.addEventListener("pointerenter",function(){
+ if(window.matchMedia("(hover: hover)").matches)dodge();
+});
 </script>
 </body>
 </html>
