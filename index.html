@@ -1,67 +1,158 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#ffb6c9"><title>A Little Surprise for Ruth 💗</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="theme-color" content="#ffb6c9">
+<title>A Little Surprise for Ruth 💗</title>
 <style>
-:root{--pink:#ff7ca8;--rose:#ff4f87;--ink:#55283c}
-*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:system-ui,sans-serif;color:var(--ink);background:linear-gradient(135deg,#ffe0eb,#fff1d9 48%,#e8dcff);overflow-x:hidden}
+:root{--ink:#55283c}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:system-ui,sans-serif;color:var(--ink);background:linear-gradient(135deg,#ffe0eb,#fff1d9 48%,#e8dcff);overflow-x:hidden}
 body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(#fff 1.5px,transparent 2px);background-size:32px 32px;opacity:.6;animation:sparkle 5s ease-in-out infinite alternate}
-@keyframes sparkle{to{opacity:.25;transform:translateY(8px)}}.floaties{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
-.floaties span{position:absolute;bottom:-50px;animation:floatUp linear infinite;opacity:.7}@keyframes floatUp{to{transform:translateY(-115vh) rotate(360deg);opacity:0}}
+@keyframes sparkle{to{opacity:.25;transform:translateY(8px)}}
+.floaties{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.floaties span{position:absolute;bottom:-50px;animation:floatUp linear infinite;opacity:.7}
+@keyframes floatUp{to{transform:translateY(-115vh) rotate(360deg);opacity:0}}
 main{position:relative;z-index:1;min-height:100vh;display:grid;place-items:center;padding:26px 15px}
-.card{width:min(620px,100%);padding:clamp(25px,6vw,48px) clamp(18px,5vw,42px);border:2px solid #fff9;border-radius:30px;background:#ffffffc9;backdrop-filter:blur(10px);box-shadow:0 22px 70px #9b547333;text-align:center;position:relative;overflow:hidden}
-.card:before{content:"";position:absolute;inset:9px;border:1px dashed #f3a4bf;border-radius:23px;pointer-events:none}.content{position:relative;z-index:1}
+.card{width:min(620px,100%);padding:clamp(25px,6vw,48px) clamp(18px,5vw,42px);border:2px solid #fff9;border-radius:30px;background:#ffffffdf;backdrop-filter:blur(10px);box-shadow:0 22px 70px #9b547333;text-align:center;position:relative;overflow:hidden}
+.card:before{content:"";position:absolute;inset:9px;border:1px dashed #f3a4bf;border-radius:23px;pointer-events:none}
+.content{position:relative;z-index:1}
 .eyebrow{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#b34a76;font-weight:800}
 h1{font-family:Georgia,serif;font-size:clamp(2.3rem,9vw,4.3rem);line-height:1.05;color:#d9437c;margin:16px 0}
 h2{font-family:Georgia,serif;font-size:clamp(1.8rem,7vw,3rem);color:#d9437c;margin:12px 0}
-p{font-size:clamp(15px,3.8vw,18px);line-height:1.75;color:#684357}.emoji{font-size:clamp(2.5rem,10vw,4.5rem);margin:12px 0;display:block;animation:bob 2.5s ease-in-out infinite}
-@keyframes bob{50%{transform:translateY(-8px) rotate(4deg)}}.buttons{display:flex;justify-content:center;gap:13px;flex-wrap:wrap;margin:27px auto 12px}
-button{border:0;border-radius:999px;padding:14px 27px;font-weight:800;font-size:16px;cursor:pointer;min-width:118px;box-shadow:0 8px 18px #a34d7026;transition:transform .18s,filter .18s}
-button:active{transform:scale(.96)}.yes{background:linear-gradient(135deg,#ff4f87,#ff8ab0);color:white}.no{background:#fff;color:#9a5473;border:1px solid #efb5cb}
-button:hover{filter:brightness(1.04)}.hidden{display:none}.note{font-size:12px;color:#a36b84;margin-top:17px}
-.garden{font-size:clamp(25px,7vw,42px);letter-spacing:4px;line-height:1.7;animation:sway 4s ease-in-out infinite alternate}@keyframes sway{to{transform:rotate(2deg) scale(1.03)}}
-.success{background:linear-gradient(135deg,#fff4fa,#fff9e9 45%,#f2eaff)}.success h1{background:linear-gradient(90deg,#ed4c91,#9d65db,#ef9a45);background-clip:text;-webkit-background-clip:text;color:transparent}
-.decline{display:inline-block;margin-top:15px;color:#87516a;font-size:13px;text-decoration:underline;text-underline-offset:3px;background:none;border:0;box-shadow:none;min-width:0;padding:8px}
-.footer{font-size:12px;color:#a16b83;margin-top:25px}@media(max-width:390px){.buttons{gap:9px}button{min-width:105px;padding:13px 19px}}
-</style></head>
-<body><div class="floaties" id="floaties"></div><main>
-<section class="card" id="gate"><div class="content">
-<div class="eyebrow">A tiny surprise • from Collins</div><span class="emoji">💌🌷</span><h1>Hey Ruth!</h1>
-<p>This is a special little gift from Collins. There's a sweet surprise waiting for you inside… are you ready? 🥹💗</p>
-<div class="buttons"><button class="yes" id="readyYes">Yesss! 💕</button><button class="no" id="readyNo">Not yet 🙈</button></div>
-<div class="note">P.S. Only good vibes beyond this gate. ✨</div></div></section>
+p{font-size:clamp(15px,3.8vw,18px);line-height:1.75;color:#684357}
+.emoji{font-size:clamp(2.5rem,10vw,4.5rem);margin:12px 0;display:block;animation:bob 2.5s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px) rotate(4deg)}}
+.buttons{display:flex;justify-content:center;gap:13px;flex-wrap:wrap;margin:27px auto 12px}
+button{border:0;border-radius:999px;padding:14px 27px;font-weight:800;font-size:16px;cursor:pointer;min-width:118px;box-shadow:0 8px 18px #a34d7026;transition:filter .18s}
+button:active{filter:brightness(.96)}
+.yes{background:linear-gradient(135deg,#ff4f87,#ff8ab0);color:white}
+.no{background:#fff;color:#9a5473;border:1px solid #efb5cb}
+.choice-area{position:relative;width:min(340px,100%);height:112px;margin:24px auto 0}
+.yes-position{position:absolute;left:calc(50% - 130px);top:0;z-index:2}
+.choice-area .no{position:absolute;left:calc(50% + 12px);top:0;z-index:3;touch-action:manipulation}
+.hidden{display:none}
+.note{font-size:12px;color:#a36b84;margin-top:17px}
+.garden{font-size:clamp(25px,7vw,42px);letter-spacing:4px;line-height:1.7;animation:sway 4s ease-in-out infinite alternate}
+@keyframes sway{to{transform:rotate(2deg) scale(1.03)}}
+.success{background:linear-gradient(135deg,#fff4fa,#fff9e9 45%,#f2eaff)}
+.success h1{background:linear-gradient(90deg,#ed4c91,#9d65db,#ef9a45);background-clip:text;-webkit-background-clip:text;color:transparent}
+.footer{font-size:12px;color:#a16b83;margin-top:25px}
+@media(max-width:390px){button{min-width:108px;padding:13px 20px}.yes-position{left:calc(50% - 125px)}}
+</style>
+</head>
+<body>
+<div class="floaties" id="floaties"></div>
+<main>
 
-<section class="card hidden" id="question"><div class="content">
-<div class="eyebrow">One little question for you</div><div class="garden">🌸🌷🌼🌹🌺</div><h2>Hey Ruth… 💗</h2>
+<section class="card" id="gate">
+<div class="content">
+<div class="eyebrow">A tiny surprise • from Collins</div>
+<span class="emoji">💌🌷</span>
+<h1>Hey Ruth!</h1>
+<p>This is a special little gift from Collins. There's a sweet surprise waiting for you inside… are you ready? 🥹💗</p>
+<div class="buttons">
+<button class="yes" id="readyYes">Yesss! 💕</button>
+<button class="no" id="readyNo" style="position:static">Not yet 🙈</button>
+</div>
+<div class="note">P.S. Only good vibes beyond this gate. ✨</div>
+</div>
+</section>
+
+<section class="card hidden" id="question">
+<div class="content">
+<div class="eyebrow">One little question for you</div>
+<div class="garden">🌸🌷🌼🌹🌺</div>
+<h2>Hey Ruth… 💗</h2>
 <p>Since we've planned a lot for the 24th, I was thinking… what if we make some time to cuddle? 🤗🥹</p>
 <p>Just us, a cosy moment, and plenty of smiles. What do you say? 🫶</p>
-<div class="buttons" id="choiceButtons"><button class="yes" id="cuddleYes">Yesss 🤗💗</button><button class="no" id="cuddleNo">No 🙃</button></div>
-<button class="decline" id="declineLink">Actually, no thanks 💛</button><div class="note">No pressure, Ruth. Your answer is always okay. 💕</div>
-</div></section>
+<div class="choice-area" id="choiceArea">
+<div class="yes-position">
+<button class="yes" id="cuddleYes">Yesss 🤗💗</button>
+</div>
+<button class="no" id="cuddleNo" type="button">No 🙃</button>
+</div>
+<div class="note">😂 The No button is feeling shy today. But your answer is always yours to choose. 💛</div>
+</div>
+</section>
 
-<section class="card hidden success" id="yay"><div class="content">
-<div class="eyebrow">Officially made my day</div><div class="garden">🌷🌸🌼🌹🌺🌻</div><span class="emoji">🥳💐💖</span>
-<h1>Congratulations, Ruth!</h1><h2>It's a yes! 😭💕</h2>
-<p>Don't worry ml, I got you 😂😂🤗</p><p>Get ready for cosy vibes, warm cuddles and a lovely time together. I can't wait to see you! 🥹🫶</p>
-<div class="garden">🌸🌹🌼💗🌷</div><h2>Byeeee! 👋💞</h2><p>See you on the 24th! 😘</p>
-<div class="footer">A little surprise made with 💗 by Collins</div></div></section>
+<section class="card hidden success" id="yay">
+<div class="content">
+<div class="eyebrow">Officially made my day</div>
+<div class="garden">🌷🌸🌼🌹🌺🌻</div>
+<span class="emoji">🥳💐💖</span>
+<h1>Congratulations, Ruth!</h1>
+<h2>It's a yes! 😭💕</h2>
+<p>Don't worry ml, I got you 😂😂🤗</p>
+<p>Get ready for cosy vibes, warm cuddles and a lovely time together. I can't wait to see you! 🥹🫶</p>
+<div class="garden">🌸🌹🌼💗🌷</div>
+<h2>Byeeee! 👋💞</h2>
+<p>See you on the 24th! 😘</p>
+<div class="footer">A little surprise made with 💗 by Collins</div>
+</div>
+</section>
 
-<section class="card hidden" id="maybe"><div class="content"><span class="emoji">🌷😊</span><h2>No worries, Ruth!</h2>
-<p>Thanks for opening my little surprise. No pressure at all — we can keep the 24th sweet in whatever way feels right for both of us. 💛</p>
-<div class="footer">With a smile, Collins 💌</div></div></section>
 </main>
 <script>
-const ids=['gate','question','yay','maybe'];
-function show(id){ids.forEach(x=>document.getElementById(x).classList.toggle('hidden',x!==id));window.scrollTo({top:0,behavior:'smooth'})}
-document.getElementById('readyYes').onclick=()=>show('question');
-document.getElementById('readyNo').onclick=()=>show('maybe');
-document.getElementById('cuddleYes').onclick=()=>show('yay');
-document.getElementById('declineLink').onclick=()=>show('maybe');
-// The "No" button playfully dodges twice, but remains clickable; there's also a clear decline link.
-const noBtn=document.getElementById('cuddleNo');let dodges=0;
-noBtn.addEventListener('pointerenter',()=>{if(dodges>=2)return;dodges++;const area=document.getElementById('choiceButtons');const maxX=Math.max(0,area.clientWidth-noBtn.offsetWidth-8);noBtn.style.transform=`translate(${Math.round((Math.random()-.5)*Math.min(130,maxX+70))}px, ${dodges%2?-18:15}px)`;if(dodges===2)noBtn.textContent='You caught me 😂'});
-noBtn.addEventListener('click',()=>show('maybe'));
-const floaties=document.getElementById('floaties'),symbols=['🌸','💗','🌷','✨','🌼','💕'];
-for(let i=0;i<22;i++){const s=document.createElement('span');s.textContent=symbols[i%symbols.length];s.style.left=Math.random()*100+'%';s.style.fontSize=(15+Math.random()*18)+'px';s.style.animationDuration=(9+Math.random()*12)+'s';s.style.animationDelay=(-Math.random()*18)+'s';floaties.appendChild(s)}
-</script></body></html>
+const ids=['gate','question','yay'];
+
+function show(id){
+ids.forEach(x=>document.getElementById(x).classList.toggle('hidden',x!==id));
+window.scrollTo({top:0,behavior:'smooth'});
+}
+
+document.getElementById('readyYes').addEventListener('click',()=>show('question'));
+document.getElementById('cuddleYes').addEventListener('click',()=>show('yay'));
+
+// Only YES advances. Tapping NO makes it dodge.
+const noBtn=document.getElementById('cuddleNo');
+const area=document.getElementById('choiceArea');
+let moveCount=0;
+
+function dodge(e){
+if(e){
+e.preventDefault();
+e.stopPropagation();
+}
+
+const maxX=Math.max(0,area.clientWidth-noBtn.offsetWidth);
+const maxY=Math.max(0,area.clientHeight-noBtn.offsetHeight);
+
+const spots=[
+{x:maxX-2,y:0},
+{x:0,y:maxY},
+{x:Math.floor(maxX*.52),y:Math.floor(maxY*.2)},
+{x:Math.floor(maxX*.18),y:Math.floor(maxY*.62)}
+];
+
+const s=spots[moveCount%spots.length];
+moveCount++;
+
+noBtn.style.left=s.x+'px';
+noBtn.style.top=s.y+'px';
+}
+
+noBtn.addEventListener('pointerdown',dodge);
+noBtn.addEventListener('click',dodge);
+noBtn.addEventListener('pointerenter',e=>{
+if(e.pointerType==='mouse')dodge(e);
+});
+
+// Floating flowers and hearts
+const floaties=document.getElementById('floaties');
+const symbols=['🌸','💗','🌷','✨','🌼','💕'];
+
+for(let i=0;i<22;i++){
+const s=document.createElement('span');
+s.textContent=symbols[i%symbols.length];
+s.style.left=Math.random()*100+'%';
+s.style.fontSize=(15+Math.random()*18)+'px';
+s.style.animationDuration=(9+Math.random()*12)+'s';
+s.style.animationDelay=(-Math.random()*18)+'s';
+floaties.appendChild(s);
+}
+</script>
+</body>
+</html>
